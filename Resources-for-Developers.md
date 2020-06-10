@@ -4,3 +4,5 @@
   * Specific entries on [question generators](https://prairielearn.readthedocs.io/en/latest/question/) and [Elements](https://prairielearn.readthedocs.io/en/latest/elements/)
 * [Source code for all existing PL Elements](https://github.com/PrairieLearn/PrairieLearn/tree/master/elements)
 
+Comprehensive [PDF cheat sheet](https://coatless.github.io/pl-cheatsheets/pdfs/prairielearn-authoring-cheatsheet.pdf) for QG development
+
