@@ -2,6 +2,8 @@
 
 Make sure you're part of the `berkeley-private` channel on the [PrairieLearn Slack](https://prairielearn.slack.com).  If not, email Prof. Fox and he'll add you.
 
+**Please use your full first and last name and a real photo** so everyone knows everyone else -- ideally on both Slack and Github, and especially if your Github username has no resemblance to your real name.
+
 It is safe to use the `berkeley-private` channel to discuss "semi-confidential" private topics, e.g. QG content, as UIUC generally doesn't monitor that channel.
 
 If you're unable to get your questions answered within `berkeley-private`, use the `pl-help` channel to ask (polite, well-formed, concise) questions about general QG development, using PL, etc., and the `pl-dev` channel specifically about developing new Elements or contributing to core PL development.
