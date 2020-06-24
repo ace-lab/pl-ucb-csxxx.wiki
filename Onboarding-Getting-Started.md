@@ -17,9 +17,18 @@ If you're unable to get your questions answered within `berkeley-private`, use t
 
 0. Install the free Docker Community Edition on your [Mac](https://docs.docker.com/docker-for-mac/install/), [Windows](https://store.docker.com/editions/community/docker-ce-desktop-windows), or Linux computer. **Windows users note:** You want the Community Edition, not the Toolbox.   Windows Home Edition doesn’t support running this, but Windows 10 Pro or Edu does. Anyone with a CalNet ID can get Windows 10 Edu from [software.berkeley.edu](https://software.berkeley.edu).
  
-0. [Install PrairieLearn onto your local Docker](https://prairielearn.readthedocs.io/en/latest/installingLocal/).  **NOTE:** Follow the instructions carefully and methodically. Be particularly careful about punctuation, spaces, etc. as the Docker command lines are quite elaborate. (HINT: wherever an example suggests using `$PWD` to expand to the full path of the current working directory, if using Windows remember that the equivalent Windows-ism is `%cd%`) The first time you run PL, it will take up to 30 minutes to download and install  a _whole bunch of stuff_, so you can do other work in the background meanwhile.
+0. If you are developing course content only and *not* planning to modify PL itself, the simplest install is by [pointing Docker at the PL repo](https://prairielearn.readthedocs.io/en/latest/installing/).  If you plan to modify PL itself (and if so, please let a faculty member know, since changes to PL must be carefully coordinated), you can [Install PrairieLearn onto your local Docker](https://prairielearn.readthedocs.io/en/latest/installingLocal/).  Either way, follow the instructions carefully and methodically. Be particularly careful about punctuation, spaces, etc. as the Docker command lines are quite elaborate. (HINT: wherever an example suggests using `$PWD` to expand to the full path of the current working directory, if using Windows remember that the equivalent Windows-ism is `%cd%`) The first time you run PL, it will take up to 30 minutes to download and install  a _whole bunch of stuff_, so you can do other work in the background meanwhile.
 
 0. Start PL locally (instructions still in that same doc) and visit `http://localhost:3000/pl` to access PL. In the top navbar click "Load from Disk" to load some test courses into PL. (In the future, you’ll instead be loading up your own courses and assessments.)
+
+The usual way to start PL locally is as follows, assuming `/path/to/your/course` is the FULL path name to a git repo representing your course.  Such Git repos live in the `ace-lab` GitHub org and have names beginning with `pl-ucb-`, as in `ace-lab/pl-ucb-cs10`.
+
+```
+docker run -it --rm -p 3000:3000 -v /path/to/your/course:/course prairielearn/prairielearn
+```
+
+This tells Docker to make the directory `/path/to/your/course` available as `/course` from PL's point of view.  If you are working with several different course repos, you can give additional `-v` options but you must specify `/course2`, `/course3`, etc. as the PL mount point.  (Up to 9 are allowed.)
+
 
 0. Once the load-from-disk sequence finishes, click PrairieLearn (top left) to return to main PL view. 
 Under Course Instances (NOT Courses), click one of the courses, and start clicking around to look at the different questions, to get a sense of what is possible.
