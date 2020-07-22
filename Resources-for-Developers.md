@@ -1,5 +1,9 @@
 # Team meetings Summer 2020
 
+**2020-07-21 all-hands checkin:**
+
+* [Recording of Zoom meeting](https://berkeley.zoom.us/rec/share/19JJD4HczkVIWqf_8E7wA_4aQIe5T6a82yYb_fEImEnX3Z-8FBJ4vFZA8YfkacFv) (needs password: `U1N6^h@2`)
+
 **2020-07-07 all-hands checkin:**
 
 * [Recording of Zoom meeting](https://berkeley.zoom.us/rec/share/osIubOHrrE9Obrfp1HH8VKUlQq7kT6a81iIdr_QLzkgAkqz97zl3cZIGQ9B7pz3X) (needs password: `3I=$lQb!`)
