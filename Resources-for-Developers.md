@@ -25,4 +25,5 @@ Comprehensive [PDF cheat sheet](https://coatless.github.io/pl-cheatsheets/pdfs/p
 # Additional links of interest
 
 [Paper from UIUC stats professors](https://arxiv.org/abs/2003.06500) about creating a PL autograder for R questions.
-* [CS10 Team's Presentation Video](https://youtu.be/KY5RM732oTI) from Snap!Con2020 showing their progress in PL/CBT.
+
+[CS10 Team's Presentation Video](https://youtu.be/KY5RM732oTI) from Snap!Con2020 showing their progress in PL/CBT.
