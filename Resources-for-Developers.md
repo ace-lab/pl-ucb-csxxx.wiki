@@ -22,6 +22,10 @@ Zoom meeting recordings:
 Comprehensive [PDF cheat sheet](https://coatless.github.io/pl-cheatsheets/pdfs/prairielearn-authoring-cheatsheet.pdf) for QG development
 
 
+# Cross-Team Projects
+
+* [Working Ideas for Drawing Problems](https://docs.google.com/document/d/16nWFoo0G9J7A9K_A1AGjHD0PvXpX_41Eza_sG2VXRhg/edit?usp=sharing) (Google Doc, use a berkeley address to edit)
+
 # Additional links of interest
 
 [Paper from UIUC stats professors](https://arxiv.org/abs/2003.06500) about creating a PL autograder for R questions.
