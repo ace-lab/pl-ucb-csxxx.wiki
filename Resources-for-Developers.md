@@ -4,11 +4,11 @@
 
 Zoom meeting recordings:
 
-* [2020-08-04](https://berkeley.zoom.us/rec/share/zOYoDune7GVJG6fhth_wRIoZGqm1aaa8hykW8_Fenx6-pE--QSUt9SrVIwLfqcj9) (needs password: `529hxt0.`)
-* [2020-07-21](https://berkeley.zoom.us/rec/share/19JJD4HczkVIWqf_8E7wA_4aQIe5T6a82yYb_fEImEnX3Z-8FBJ4vFZA8YfkacFv) (needs password: `U1N6^h@2`)
-* [2020-07-07](https://berkeley.zoom.us/rec/share/osIubOHrrE9Obrfp1HH8VKUlQq7kT6a81iIdr_QLzkgAkqz97zl3cZIGQ9B7pz3X) (needs password: `3I=$lQb!`)
-* [2020-06-23](https://berkeley.zoom.us/rec/share/6eNvcLGzyDlIR8-Qs2L0AqQfQJS9T6a823AervRbzRpjxnL-d0vZQ2Cb3I1N5URB) (needs password: `6v#!1v^X`)
-* **2020-06-09 Kickoff meeting:** [Zoom recording](https://berkeley.zoom.us/rec/share/y9EvD5vQ8lJJf5Xt6Ab9QP8-LsfKaaa80XUXrPMPyRk-Ai_QNCbCNACsTIiIfbVw) (needs password: `1w$9=.3&`), [Slides](https://docs.google.com/presentation/d/1lkTCnLFtjlihn2aES7zQAn7muV37faYI5kcIAHTxojY/edit?usp=sharing)
+* [2020-08-04](https://berkeley.zoom.us/rec/share/zOYoDune7GVJG6fhth_wRIoZGqm1aaa8hykW8_Fenx6-pE--QSUt9SrVIwLfqcj9) (needs password: `529hxt0.`) [Youtube link] (https://www.youtube.com/watch?v=bJV2g1tEt4Q)
+* [2020-07-21](https://berkeley.zoom.us/rec/share/19JJD4HczkVIWqf_8E7wA_4aQIe5T6a82yYb_fEImEnX3Z-8FBJ4vFZA8YfkacFv) (needs password: `U1N6^h@2`) [Youtube link] (https://www.youtube.com/watch?v=paH19nUYYls)
+* [2020-07-07](https://berkeley.zoom.us/rec/share/osIubOHrrE9Obrfp1HH8VKUlQq7kT6a81iIdr_QLzkgAkqz97zl3cZIGQ9B7pz3X) (needs password: `3I=$lQb!`) [Youtube link] (https://www.youtube.com/watch?v=6WBpRs6lPf4)
+* [2020-06-23](https://berkeley.zoom.us/rec/share/6eNvcLGzyDlIR8-Qs2L0AqQfQJS9T6a823AervRbzRpjxnL-d0vZQ2Cb3I1N5URB) (needs password: `6v#!1v^X`) [Youtube link] (https://www.youtube.com/watch?v=QNGyujVE9eI)
+* **2020-06-09 Kickoff meeting:** [Zoom recording](https://berkeley.zoom.us/rec/share/y9EvD5vQ8lJJf5Xt6Ab9QP8-LsfKaaa80XUXrPMPyRk-Ai_QNCbCNACsTIiIfbVw) (needs password: `1w$9=.3&`), [Slides](https://docs.google.com/presentation/d/1lkTCnLFtjlihn2aES7zQAn7muV37faYI5kcIAHTxojY/edit?usp=sharing), [Youtube link](https://www.youtube.com/watch?v=f2F7xdGx3Oo)
 
 
 # Resources from UIUC PL team
