@@ -4,6 +4,7 @@
 
 Zoom meeting recordings:
 
+* [2020-08-18](https://berkeley.zoom.us/rec/share/tcopELrz-0pIQZWX7n7ud7wHQ6v1T6a8gXUc-qFfyx1Lup-1UZOHSxcQwxiVB7OP) (needs password: `4bCNEL^@`)
 * [2020-08-04](https://berkeley.zoom.us/rec/share/zOYoDune7GVJG6fhth_wRIoZGqm1aaa8hykW8_Fenx6-pE--QSUt9SrVIwLfqcj9) (needs password: `529hxt0.`) [Youtube link](https://www.youtube.com/watch?v=bJV2g1tEt4Q)
 * [2020-07-21](https://berkeley.zoom.us/rec/share/19JJD4HczkVIWqf_8E7wA_4aQIe5T6a82yYb_fEImEnX3Z-8FBJ4vFZA8YfkacFv) (needs password: `U1N6^h@2`) [Youtube link](https://www.youtube.com/watch?v=paH19nUYYls)
 * [2020-07-07](https://berkeley.zoom.us/rec/share/osIubOHrrE9Obrfp1HH8VKUlQq7kT6a81iIdr_QLzkgAkqz97zl3cZIGQ9B7pz3X) (needs password: `3I=$lQb!`) [Youtube link](https://www.youtube.com/watch?v=6WBpRs6lPf4)
