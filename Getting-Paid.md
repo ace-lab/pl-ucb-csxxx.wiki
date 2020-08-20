@@ -10,6 +10,8 @@ Download and fill out [this PDF](https://drive.google.com/file/d/123DNtDZlTvklj8
 
 # 2. Upload your filled-out PDF form [here](https://drive.google.com/drive/folders/1v8CSwjeY0LB9yrdE0pxbywCqwkkaC2_V?usp=sharing)
 
+Dan Garcia will e-sign them and send them on to [Lauren Mitchell](mailto:gavinboy@berkeley.edu).
+
 # 3. Sign up on CalTime if you haven't already
 
 (TBD)
