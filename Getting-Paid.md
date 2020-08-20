@@ -1,4 +1,6 @@
-If you are a **UC Berkeley undergrad** doing PL/CBT development as paid work (vs. for credit; check with your faculty advisor), you need to follow these steps to get paid:
+If you are a **UC Berkeley undergrad** doing PL/CBT development as paid work (vs. for credit; check with your faculty advisor), you need to follow these steps to get paid.
+
+Note that this is for getting paid for work performed **since 07/27/2020**.  There should already be payments in process (though it can take a while) for all work done up to and including 7/24/2020.
 
 # 1. Fill out waiver
 
@@ -12,7 +14,7 @@ Download and fill out [this PDF](https://drive.google.com/file/d/123DNtDZlTvklj8
 
 Dan Garcia will e-sign them and send them on to [Lauren Mitchell](mailto:gavinboy@berkeley.edu).
 
-# 3. Sign up on CalTime if you haven't already
+# 3. Sign up on CalTime if you haven't already, for reporting your hours.
 
 (TBD)
 
