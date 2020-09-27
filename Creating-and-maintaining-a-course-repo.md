@@ -18,12 +18,14 @@ e.g. `pl-ucb-cs61a`, `pl-ucb-ee120`, etc.
 
 4. Select **private** as the new repo's visibility, since PL-related repos will necessarily contain sensitive content (future exam questions, etc.)
 
-5. Create a new team `pl-dev-`_university_`-`_course_, e.g. `pl-dev-ucb-cs10` and grant that team **read and write** access on your repo. Add all instructors and student
+5. Create a new team `pl-dev-`_university_`-`_course_, e.g. `pl-dev-ucb-cs10` and grant that team **maintain** access on your repo. Add all instructors and student
 developers for the course to that team. If you don't have the privileges to do this in the org, ask one of the org's owners.
 
-5. Also, you must grant the teams `cbt-DEV-machines` and `cbt-PROD-machines` **read only** access to your course repo, in order that the courses can be served from Berkeley's PL servers.
+**Please do not grant access to repos on a person-by-person basis.  Teams make it possible for us to track exactly who has access to which course repos!**
 
-6. **Important.** Just about every type of thing in PL -- course, question, element, etc. -- has a UUID (Universally Unique ID).  You can generate one my typing `uuidgen` at a Mac terminal or by using the [UUID generator](https://www.uuidgenerator.net). For safety, in this template repo all UUID values have been set to "9999...".  **In your new repo, immediately `git rm` any files you do not need, and in the files that remain, replace every UUID with a fresh one.**
+5. Also, grant **read** access to the pseudo-users `cbt-DEV-machines` and `cbt-PROD-machines` on your course repo, in order that the courses can be served from Berkeley's PL servers.
+
+6. **Important.** Just about every type of thing in PL -- course, question, element, etc. -- has a UUID (Universally Unique ID).  You can generate one by typing `uuidgen` at a Mac terminal or by using the [UUID generator](https://www.uuidgenerator.net). For safety, in the template repo all UUID values have been set to "9999...".  **In your new repo, immediately `git rm` any files you do not need, and in the files that remain, replace every UUID with a fresh one.**
 
 ## Repo structure
 
