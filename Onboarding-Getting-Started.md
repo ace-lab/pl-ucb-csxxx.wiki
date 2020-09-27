@@ -1,12 +1,13 @@
-# 1. Get connected to team
+# 1. Get connected to teams
 
-Make sure you're part of the `berkeley-private` channel on the [PrairieLearn Slack](https://prairielearn.slack.com).  If not, email Prof. Fox and he'll add you.
+**Slack access:** Make sure you're part of the `berkeley-private` channel on the [PrairieLearn Slack](https://prairielearn.slack.com).  If not, email Prof. Fox and he'll add you.  
 
-**Please use your full first and last name and a real photo** so everyone knows everyone else -- ideally on both Slack and Github, and especially if your Github username has no resemblance to your real name.
+**Please use your full first and last name and a real photo** on both Slack and Github.
 
-It is safe to use the `berkeley-private` channel to discuss "semi-confidential" private topics, e.g. QG content, as UIUC generally doesn't monitor that channel.
+It is safe to use the `berkeley-private` channel to discuss "semi-confidential" private topics, e.g. QG content, as UIUC generally doesn't monitor that channel.  If you're unable to get your questions answered within `berkeley-private`, use the `pl-help` channel to ask (polite, well-formed, concise) questions about general QG development, using PL, etc., and the `pl-dev` channel specifically about developing new Elements or contributing to core PL development.
 
-If you're unable to get your questions answered within `berkeley-private`, use the `pl-help` channel to ask (polite, well-formed, concise) questions about general QG development, using PL, etc., and the `pl-dev` channel specifically about developing new Elements or contributing to core PL development.
+**GitHub access:**  All onboarded developers are given read access to the `pl-ucb-csxxx` repo, which includes example questions and other useful stuff.
+To get access to the repo for the course you're working on, find an owner/admin of that repo and ask them to add you to the appropriate team.  Repo names are `pl-`_school_`-`_course_`, eg `pl-ucb-cs61b`, `pl-csulb-cecs303`, and so on.
 
 # 2. Review materials from 2020-06-09 kickoff meeting
 
