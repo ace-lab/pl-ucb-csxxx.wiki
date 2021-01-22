@@ -4,6 +4,12 @@ The top-level `infoCourse.json` of each repo defines a few "global" tags that al
 
 - ALL tags should be lowercase for consistency throughout the course repo.
 
+### Required Files
+
+A file `screenshot0.png` at the top level of each question's directory should show a representative screenshot of the question as seen by a student.  This will help quickly browse questions, especially with to-be-created authoring tools.
+
+The `README.md` should display this image so that it's visible on the "landing page" for each question generator's subdirectory.
+
 ### Required Tags
 
 1. Type of assessment:
