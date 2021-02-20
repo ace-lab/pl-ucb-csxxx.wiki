@@ -14,6 +14,8 @@ All elements that support "correct answer" functionality are graded for you.  Fo
 
 Regular HTML markup, interspersed with PL [elements](https://prairielearn.readthedocs.io/en/latest/elements/).
 
+The two main required parts are `<pl-question-panel>...</pl-question-panel>`, which shows the question and collects responses, and `<pl-answer-panel>...</pl-answer-panel>`, which shows the correct answer after student submits their answer (if the assessment is so configured).
+
 [Bootstrap](https://getbootstrap.com) is loaded, so use its standard classes for formatting things.  **Don't** use hardwired style attributes (`<div bgcolor="red">`).  **Don't** use tables to lay things out; use Bootstrap's `row` and `col` classes.  **Don't** use inline CSS stylesheets unless there is absolutely no other choice; you'll almost certainly make either an aesthetically poor choice or one that harms a11y.
 
 [Mustache](http://mustache.github.io/mustache.5.html) can be used to dereference `params`.  If something was set up in `server.py` as `data["params"]["foo"]` then it can be interpolated in HTML with `{{params.foo}}`.  The namespace of params is flat.
