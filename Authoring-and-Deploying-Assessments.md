@@ -16,8 +16,9 @@ Before an assessment can be deployed to students, you **must** do the following,
 * Post a note in the `#berkeley-cbt-ops` channel of the [UIUC PL Slack](https://prairielearn.slack.com) stating that you've made the calendar entry.
 
 # Creating the assessment
-
-TBD: instructions on creating the appropriate JSON file(s) for the assessment
+- The [PL Assessment Configuration](https://prairielearn.readthedocs.io/en/latest/assessment/) page provides most of the information needed to create and configure an assessment. See next items for useful and critical information
+- You **must set the `credit` property in `allowAccess`** otherwise it's assumed to be 0 and student scores will be 0% in an assessment even if they answer all questions correctly! The [`accessControl` documentation of `credit`](https://prairielearn.readthedocs.io/en/latest/accessControl/#credit) provides how the value of this property is used
+- You should **avoid the `"mode" : "Exam"` property**. At first look, this seems like something you want. But it's not! This is strictly for assessments run at UIUC's Computer Based Testing Facility and the assessment will only be available if it's access from there. The [`accessControl` documentation of server modes](https://prairielearn.readthedocs.io/en/latest/accessControl/#server-modes) explains this property. Basically, if you're not at UIUC, avoid it!
 
 # Deploying the assessment
 
