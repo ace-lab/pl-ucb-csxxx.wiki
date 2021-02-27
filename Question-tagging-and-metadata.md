@@ -24,6 +24,42 @@ The `README.md` should display this image so that it's visible on the "landing p
    - Use your institution's approved naming conventions as per policy.
    - For UC Berkeley, the correct tag name is 'berkeley'.
 
+### Recommended Tags
+
+1. Type of exam question: (These may vary by course, Ex: midterm2)
+   - quiz
+   - midterm
+   - final
+   - Developers should define these for their course in `infoCourse.json`
+2. Difficulty of the question relative to class pace:
+   - easy
+   - medium
+   - hard
+3. Answer format tag: (tag multiple for multiple elements)
+   - radio --> single select multiple choice
+   - checkbox --> multiple select multiple choice
+   - blank --> input box (string, integer, symbol, ect.)
+   - code (The answer format is a piece of code.)
+     - CS10 has changed this tag to 'dead python' for specificity. Feel free to change it accordingly.
+   - dropdown
+   - matrix
+   - drawing (The answer format requires drawing on a canvas to input a graphical representation of an answer.)
+4. Stage of completion:
+   - alpha (question is ready for TA review)
+   - beta (question is ready for instructor to review)
+   - release (instructor has blessed the question and can now be released to students)`'/
+5. Any subtopics not covered in the Topics section of `infoCourse.json` should be defined on `infoCourse.json` under tags.
+6. Conceptual v Numerical variants: (ex: 4v5)
+   - Conceptual variants are the number of times the prompt changes in a QG.
+   - Numerical variants are the number of times the values or other parameters in a question change.
+   - If every conceptual variant has 5 numerical variants and we have 4 conceptual variants, we get "4v5".
+   - These should not be defined in `infoCourse.json` and only tagged in each question's `info.json`.
+7. Semester the original question was written in and the question number: (Ex: Fa18Q6 or Sp20Q10 or Su20)
+   - Usually the 'type of exam' tag goes hand in hand with this tag.
+   - These should not be defined in `infoCourse.json` and only tagged in each question's `info.json`.
+
+NOTE: Any tags not defined in `infoCourse.json` but tagged in each question's `info.json` will default to the gray1 color on Prairielearn.
+
 ### Automatic Validation
 
 To enforce adherence to these required tags, we have a few tools in place. There is a pre-commit hook script, `pre-commit`, that does two things:
@@ -60,41 +96,7 @@ Specifying `exam_question_type` to `true` will tell the validation flow that the
 
 3. Lastly, in `info_json_check.py`, on line 24 you can find the `fields` variable. This is a list of all the categories of required tags. Simply add any category to this list. So, for our running example, I would simply add "exam_question_type".
 
-### Recommended Tags
 
-1. Type of exam question: (These may vary by course, Ex: midterm2)
-   - quiz
-   - midterm
-   - final
-   - Developers should define these for their course in `infoCourse.json`
-2. Difficulty of the question relative to class pace:
-   - easy
-   - medium
-   - hard
-3. Answer format tag: (tag multiple for multiple elements)
-   - radio --> single select multiple choice
-   - checkbox --> multiple select multiple choice
-   - blank --> input box (string, integer, symbol, ect.)
-   - code (The answer format is a piece of code.)
-     - CS10 has changed this tag to 'dead python' for specificity. Feel free to change it accordingly.
-   - dropdown
-   - matrix
-   - drawing (The answer format requires drawing on a canvas to input a graphical representation of an answer.)
-4. Stage of completion:
-   - alpha (question is ready for TA review)
-   - beta (question is ready for instructor to review)
-   - release (instructor has blessed the question and can now be released to students)`'/
-5. Any subtopics not covered in the Topics section ojf `infoCourse.json` should be defined on `infoCourse.json` under tags.
-6. Conceptual v Numerical variants: (ex: 4v5)
-   - Conceptual variants are the number of times the prompt changes in a QG.
-   - Numerical variants are the number of times the values or other parameters in a question change.
-   - If every conceptual variant has 5 numerical variants and we have 4 conceptual variants, we get "4v5".
-   - These should not be defined in `infoCourse.json` and only tagged in each question's `info.json`.
-7. Semester the original question was written in and the question number: (Ex: Fa18Q6 or Sp20Q10 or Su20)
-   - Usually the 'type of exam' tag goes hand in hand with this tag.
-   - These should not be defined in `infoCourse.json` and only tagged in each question's `info.json`.
-
-NOTE: Any tags not defined in `infoCourse.json` but tagged in each question's `info.json` will default to the gray1 color on Prairielearn.
 
 ## Question Generator Template
 
