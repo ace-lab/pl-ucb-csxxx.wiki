@@ -25,3 +25,8 @@ Before an assessment can be deployed to students, you **must** do the following,
 `cbt-dev.berkeley.edu` is the current student-facing server.
 
 TBD: instructions for "testing" an assessment using Docker, then deploying it on `cbt-dev`
+
+# Access to variant given to student
+If for some reason, you need to see the specific variant of a question, try the following (Posted by Jonatan on Slack#pl-help):
+> if you go to the assessment log under the assessment details, you will find the specific instances the student used (e.g., S-1#1). If you click on that link you'll find the student's version of that particular variant.
+If from there you go to the Instructor information box, you will see a link for the QID, that link feeds the appropriate variant seed to the instructor view.
