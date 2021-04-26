@@ -28,6 +28,14 @@ Comprehensive [PDF cheat sheet](https://coatless.github.io/pl-cheatsheets/pdfs/p
 
 * [Working Ideas for Drawing Problems](https://docs.google.com/document/d/16nWFoo0G9J7A9K_A1AGjHD0PvXpX_41Eza_sG2VXRhg/edit?usp=sharing) (Google Doc, use a berkeley address to edit)
 
+# Creating an element? Want to have decent tests for it?
+
+1. Write a `test()` function inside the element, following [this spec](https://prairielearn.readthedocs.io/en/latest/devElements/#element-functions)
+ 
+2. Add a question in the directory `exampleCourse/questions/element/` that exercises all the main functionality of the element. The `pl-number-input` element has a question called `element/numberInput`, for example.
+
+3. Add that question to the list in `tests/testExampleCourseQuestions.js` so it will be tested as part of CI.
+
 # Additional links of interest
 
 [Paper from UIUC stats professors](https://arxiv.org/abs/2003.06500) about creating a PL autograder for R questions.
