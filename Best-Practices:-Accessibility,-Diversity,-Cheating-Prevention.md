@@ -15,7 +15,7 @@ A basic rule is: don't embed style hints into HTML markup in `question.html`.  F
 
 # Preventing "collaborative cheating"
 
-In the 2018 paper [How Much Randomization is Needed to Deter Collaborative Cheating on Asynchronous Exams?](http://zilles.cs.illinois.edu/papers/chen_paper_async_randomization_las_2018.pdf), the PrairieLearn authors studide _collaborative cheating,_ in which a cheater tries to get information about the exam from a student who has already taken the exam.  The authors found as follows:
+In the 2018 paper [How Much Randomization is Needed to Deter Collaborative Cheating on Asynchronous Exams?](http://zilles.cs.illinois.edu/papers/chen_paper_async_randomization_las_2018.pdf), the PrairieLearn authors studied _collaborative cheating,_ in which a cheater tries to get information about the exam from a student who has already taken the exam.  The authors found as follows:
 
 * An exam should consist mostly of *variant-rich* questions (vs. fixed questions with no variation)
 * Each exam question "slot" should randomly draw from a pool of three or four possible "equivalent" questions for that slot
