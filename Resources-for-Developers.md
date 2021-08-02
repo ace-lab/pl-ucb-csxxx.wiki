@@ -4,6 +4,7 @@
 
 Zoom meeting recordings:
 
+* [2021-08-02 - Adding hints to MCQs](https://studio.youtube.com/video/ZZ-1xb4Nbls/edit) from Cristian Moran and Irene Ortega
 * [2021-07-21 - New drawing element enhancements](https://www.youtube.com/watch?v=fP-LLmgDBFE) from Ruben Bramasco and Gregory Litman-Navarro at CSULB
 * [2021-06-21](https://youtu.be/aZo2mY5HuM4)
 * [2020-09-01](https://berkeley.zoom.us/rec/share/_dBLLLbz9mNOc7fj5xnuZLYNIJ3Yeaa8gXAZ-6YJyk5wBH_I_YNr8j1WiOvMIGpb) (needs password: `6iX5Ny7@`)
