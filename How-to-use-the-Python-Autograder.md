@@ -103,7 +103,7 @@ You will be able to reference this in `tests/test.py`
 Code to set up some variables. Here is where we use `data['params']['names_for_user']`. Because we did not define any variables for the user to use, we can just leave this file blank.
 
 ### `tests/test.py`
-Here is where we can our tests.
+Here is where we can write our tests.
 ```python
 from pl_helpers import name, points
 from pl_unit_test import PLTestCase
