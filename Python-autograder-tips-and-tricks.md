@@ -137,26 +137,33 @@ def test_1(self):
 
 To address the problem that global statements are executed immediately when loaded into a Python test, we can silently place the student's code into a secret function. Suppose a question requires a student to assign a value to the global variable `x`, and functions are not being used. We can:
 
-For a **pl-order-blocks** problem:
-
 ```python
 # in server.py
+  
 def base64_encode_string(s):
     # do some wonky encode/decode because base64 expects a bytes object
     return base64.b64encode(s.encode('utf-8')).decode('utf-8')
 
+def base64_decode_bytes(b):
+    return base64.b64decode(b).decode('utf-8')
+
 def parse(data):
-    answer = ['']
-    answer.extend(row['inner_html'] for row in data['submitted_answers']['blocks']) #replace `blocks` with the `answers-name` of your pl-order-blocks element.
-    answer.append('')
-    answer = '\n    '.join(answer) + '\n' # add 4 spaces in front and a newline at the end of each line
-    # ship the answer off to the autograder
-    data['submitted_answers']['_files'] = [
-        {
-            'name': 'user_code.py',
-            'contents': base64_encode_string(answer)
-        }
-    ]
+    # The pl-file-editor and pl-order-blocks elements will have already constructed a b64-encoded byte array of the user's program.
+    # We have to decode that, split up the lines, then insert an indent before each line.
+    files = data['submitted_answers'].get('_files', None)
+    if files:
+        answer_str = base64_decode_bytes(files[0]['contents'])
+        answer = ['']
+        answer.extend(answer_str.split('\n'))
+        answer.append('')
+        answer = '\n    '.join(answer) + '\n' # add 4 spaces in front and a newline at the end of each line
+        # ship the answer off to the autograder
+        data['submitted_answers']['_files'] = [
+            {
+                'name': 'user_code.py',
+                'contents': base64_encode_string(answer)
+            }
+        ]
 ```
 
 TODO: how to get the submitted code from a pl-file-editor.
