@@ -121,6 +121,8 @@ class Test(PLTestCase):
             points += 1
         Feedback.set_score(points)
 ```
+We will go through this code from the top to the bottom.
+
 - PrairieLearn comes with many features. The 3 imports at the beginning are 3 of the most important features.
 
 - In class `Test`, that extends `PLTestCase`, you will have your test cases.
