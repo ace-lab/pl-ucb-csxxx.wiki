@@ -132,3 +132,31 @@ def test_1(self):
 ```
 
 **Tip:** are you struggling to get students to *stop printing* in their functions? Patch their output and fail a test case if the buffer's len is not 0!
+
+## Running function-less code more than once
+
+To address the problem that global statements are executed immediately when loaded into a Python test, we can silently place the student's code into a secret function. Suppose a question requires a student to assign a value to the global variable `x`, and functions are not being used. We can:
+
+For a **pl-order-blocks** problem:
+
+```python
+# in server.py
+def base64_encode_string(s):
+    # do some wonky encode/decode because base64 expects a bytes object
+    return base64.b64encode(s.encode('utf-8')).decode('utf-8')
+
+def parse(data):
+    answer = ['']
+    answer.extend(row['inner_html'] for row in data['submitted_answers']['blocks']) #replace `blocks` with the `answers-name` of your pl-order-blocks element.
+    answer.append('')
+    answer = '\n    '.join(answer) + '\n' # add 4 spaces in front and a newline at the end of each line
+    # ship the answer off to the autograder
+    data['submitted_answers']['_files'] = [
+        {
+            'name': 'user_code.py',
+            'contents': base64_encode_string(answer)
+        }
+    ]
+```
+
+TODO: how to get the submitted code from a pl-file-editor.
