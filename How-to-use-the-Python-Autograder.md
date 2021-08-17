@@ -88,7 +88,7 @@ def generate(data):
 
 ##### Note: `name` must be exactly the variable you expect to see in the student code. Description and type don't really matter.
 
-### `test/`
+### `tests/`
 Folder for the autograding test files.
 
 ### `tests/ans.py`
