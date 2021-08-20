@@ -40,11 +40,7 @@ These are the CSS attributes that can be assigned to the UML drawing elements in
 | Attribute Name | Type | Default | Description  |
 --- | --- | --- | ---
 | `umlLineType` | string | Default | Type of UML line. |
-| `nodes` | list of dict | [
-                {"left": 200, "top": 200},
-                {"left": 340, "top": 200},
-                {"left": 380, "top": 200},
-            ] | Coordinates of each vertex. {top: 20, left: 30} (must be careful with quotations) |
+| `nodes` | list of dict | [{"left": 200, "top": 200},{"left": 340, "top": 200},{"left": 380, "top": 200},] | Coordinates of each vertex. {top: 20, left: 30} (must be careful with quotations) |
 | `end1Shape` and `end2Shape` | string | Default | Type of shape at the endpoint ex. "triangle" |
 | `end1Fill` and `end1Fill` | string | Default | Fill color of endpoint (may not always be a hex number) |
 | `dashed` | boolean | Default | True if dashed |
