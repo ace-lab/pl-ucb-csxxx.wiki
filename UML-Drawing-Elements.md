@@ -1,3 +1,6 @@
+# Overview
+
+# CSS Attributes
 
 
 # Submitted Answers
@@ -9,6 +12,13 @@ Each custom element will have the following in it's submitted answer.
 |---|---|---|
 | `id` | int | Id of element |
 | `gradingName` | string | Type of PL element |
+
+## pl-uml-class
+| Attribute Name | type | Description |
+|---|---|---|
+| `className` | int | The name of the UML class. |
+| `attributes` | int | Attributes in the UML class. |
+| `methods` | string | Methods in the UML class. |
 
 ## pl-poly-line
 | Attribute Name | type | Description |
