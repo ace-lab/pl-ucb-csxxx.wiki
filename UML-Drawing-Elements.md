@@ -4,6 +4,10 @@
 These are the CSS attributes that can be assigned to the UML drawing elements in the HTML file.
 
 ## pl-uml-class
+```html
+<pl-uml-class> class-name="Enter Text" grid-size="20" class-name-editable="true"></pl-uml-class>
+<pl-drawing-button type="pl-uml-class" class-name="Enter Text" grid-size="20" class-name-editable="true"></pl-drawing-button>
+```
 | Attribute Name | Type | Default | Description  |
 --- | --- | --- | ---
 `width` | float | 200 | Horizontal width of the canvas (in pixels). |
