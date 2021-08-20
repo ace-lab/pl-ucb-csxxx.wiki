@@ -1,5 +1,5 @@
 # Overview
-Below are the CSS attributes and raw submitted answers for the UML drawing elements. There are several examples of using the drawing elements in questions [here](https://github.com/ace-lab/pl-ucb-csxxx/tree/uml-drawing-elements/questions/drawing-tutorials). You can also check out the docs for the Python classes [here](https://github.com/ace-lab/pl-ucb-csxxx/blob/uml-drawing-elements/serverFilesCourse/customElements/UMLclasses/README.md)
+Below are the CSS attributes and raw submitted answers for the UML drawing elements. There are several examples of using the drawing elements in questions [here](https://github.com/ace-lab/pl-ucb-csxxx/tree/uml-drawing-elements/questions/drawing-tutorials). You can also check out the docs for the Python classes [here.](https://github.com/ace-lab/pl-ucb-csxxx/blob/uml-drawing-elements/serverFilesCourse/customElements/UMLclasses/README.md)
 
 # CSS Attributes
 These are the CSS attributes that can be assigned to the UML drawing elements in the HTML file.
