@@ -1,6 +1,24 @@
 # Overview
 
 # CSS Attributes
+These are the CSS attributes that can be assigned to the UML drawing elements in the HTML file.
+
+## pl-uml-class
+| Attribute Name | Type | Default | Description  |
+--- | --- | --- | ---
+`width` | float | 200 | Horizontal width of the canvas (in pixels). |
+`height` | float | 100 | Vertical width of the canvas (in pixels).  |
+`class-name` | string | -- | Name of UML Class |
+`top` | float | 100 | Y coordinate of UML class |
+`left` | float | 100 | X coordinate of UML class |
+`starting-attributes` | list of strings | [] | Starting attributes in UML class |
+`starting-methods` | list of strings | [] | Starting methods in UML class |
+`uml-text-font` | int | 15 | Font size of attributes and methods |
+`start-attr-editable` | boolean | false |  If true, starting attributes can be edited |
+`start-mthd-editable` | boolean | false | If true, starting methods can be edited |
+`class-name-editable` | boolean | false | If true, UML class name can be edited |
+`grid-size` | int | 0 | Grid size of canvas, if you want the UML class to snap to grid |
+`selectable` | boolean | true | If true, the UML class can be moved by user |
 
 
 # Submitted Answers
@@ -27,7 +45,7 @@ Each custom element will have the following in it's submitted answer.
 | `vertices` | list of dict | Coordinates of each vertex.|
 | `umlLineType` | string | Type of UML line. |
 | `end1Shape` and `end2Shape` | string | Type of shape at the endpoint ex. "triangle" |
-| `end1Fill` and `end1Fill| string | Fill color of endpoint (may not always be a hex number) |
+| `end1Fill` and `end1Fill` | string | Fill color of endpoint (may not always be a hex number) |
 | `dashed` | boolean | True if dashed |
 
 ## pl-constraint
