@@ -51,6 +51,12 @@ These are the CSS attributes that can be assigned to the UML drawing elements in
 `grid-size` | int | 0 | Grid size of canvas, if you want the vertices to snap to the grid
 
 ## pl-constraint
+```html
+<pl-drawing-button type="pl-constraint" constraint-type="1..1" coordinates="[200, 200]"></pl-drawing-button>
+<pl-drawing-button type="pl-constraint" constraint-type="1..*" coordinates="[200, 200]"></pl-drawing-button>
+<pl-drawing-button type="pl-constraint" constraint-type="0..1" coordinates="[200, 200]"></pl-drawing-button>
+<pl-drawing-button type="pl-constraint" constraint-type="0..*" coordinates="[200, 200]"></pl-drawing-button>
+```
 | Attribute Name | Type | Default | Description  |
 --- | --- | --- | ---
 `constraint-type` | string | -- | Type of constraint. Values: "1..1", "1..*", "0..1", "0..*"
