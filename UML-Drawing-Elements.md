@@ -13,16 +13,27 @@ These are the CSS attributes that can be assigned to the UML drawing elements in
 `left` | float | 100 | X coordinate of UML class |
 `starting-attributes` | list of strings | [] | Starting attributes in UML class |
 `starting-methods` | list of strings | [] | Starting methods in UML class |
-`uml-text-font` | int | 15 | Font size of attributes and methods |
+`uml-text-font` | float | 15 | Font size of attributes and methods |
 `start-attr-editable` | boolean | false |  If true, starting attributes can be edited |
 `start-mthd-editable` | boolean | false | If true, starting methods can be edited |
 `class-name-editable` | boolean | false | If true, UML class name can be edited |
 `grid-size` | int | 0 | Grid size of canvas, if you want the UML class to snap to grid |
 `selectable` | boolean | true | If true, the UML class can be moved by user |
 
+## pl-uml-text
+```html
+<pl-drawing-button type="pl-uml-text" coordinates="[50, 50]" font-size="15" starting-text="+ Method() : type" text-type="method"></pl-drawing-button>
+```
+| Attribute Name | Type | Default | Description  |
+--- | --- | --- | ---
+`coordinates` | List of float | -- | X and Y coordinates of uml-text format: "[2, 2]" (commas and spaces matter) |
+`font-size` | float | -- | Font size of text |
+`starting-text` | string | -- | Starting text, before user edits |
+`text-type` | string | -- | The type of text. "method" or "attribute" are the only values |
+
 
 # Submitted Answers
-These are the important submitted answers data that can be retrieved from a student submission. These are not extensive, if you would like to see a the full submitted answer you can turn on debug mode on a specific question and look under `associated data`. You will see the JSON data under the name of your PL-drawing css tag. 
+These are the important submitted answers data that can be retrieved from a student submission. These are not extensive, if you would like to see a the full submitted answer you can turn on debug mode on a specific question and look under `associated data`. You will see the JSON data under the name of your PL-drawing CSS tag. 
 
 ## Base custom element
 Each custom element will have the following in it's submitted answer.
