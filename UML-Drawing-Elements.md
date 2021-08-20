@@ -50,6 +50,12 @@ These are the CSS attributes that can be assigned to the UML drawing elements in
 `dashed` | boolean | Default | True if dashed
 `grid-size` | int | 0 | Grid size of canvas, if you want the vertices to snap to the grid
 
+## pl-constraint
+| Attribute Name | Type | Default | Description  |
+--- | --- | --- | ---
+`constraint-type` | string | -- | Type of constraint. Values: "1..1", "1..*", "0..1", "0..*"
+`coordinates` | list of float |  -- | X and Y coordinates of uml-text format: "[2, 2]" (commas and spaces matter)
+
 # Submitted Answers
 These are the important submitted answers data that can be retrieved from a student submission. These are not extensive, if you would like to see a the full submitted answer you can turn on debug mode on a specific question and look under `associated data`. You will see the JSON data under the name of your PL-drawing CSS tag. 
 
