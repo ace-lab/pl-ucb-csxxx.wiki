@@ -43,11 +43,12 @@ These are the CSS attributes that can be assigned to the UML drawing elements in
 ```
 | Attribute Name | Type | Default | Description  |
 --- | --- | --- | ---
-| `umlLineType` | string | Default | Type of UML line. |
-| `nodes` | list of dict | [{"left": 200, "top": 200},{"left": 340, "top": 200},{"left": 380, "top": 200},] | Coordinates of each vertex. |
-| `end1Shape` and `end2Shape` | string | "circle" | Type of shape at the endpoint ex. "triangle" |
-| `end1Fill` and `end1Fill` | string | "black" | Fill color of endpoint |
-| `dashed` | boolean | Default | True if dashed |
+`umlLineType` | string | Default | Type of UML line. |
+`nodes` | list of dict | [{"left": 200, "top": 200},{"left": 340, "top": 200},{"left": 380, "top": 200},] | Coordinates of each vertex.
+`end1Shape` and `end2Shape` | string | "circle" | Type of shape at the endpoint ex. "triangle"
+`end1Fill` and `end1Fill` | string | "black" | Fill color of endpoint
+`dashed` | boolean | Default | True if dashed
+`grid-size` | int | 0 | Grid size of canvas, if you want the vertices to snap to the grid
 
 # Submitted Answers
 These are the important submitted answers data that can be retrieved from a student submission. These are not extensive, if you would like to see a the full submitted answer you can turn on debug mode on a specific question and look under `associated data`. You will see the JSON data under the name of your PL-drawing CSS tag. 
