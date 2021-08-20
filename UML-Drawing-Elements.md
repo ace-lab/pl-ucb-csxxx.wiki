@@ -37,6 +37,10 @@ These are the CSS attributes that can be assigned to the UML drawing elements in
 `text-type` | string | -- | The type of text. "method" or "attribute" are the only values |
 
 ## pl-poly-line
+```html
+<pl-drawing-button type="pl-poly-line" dashed="true" uml-line-type="composition" grid-size="20"></pl-drawing-button>
+<pl-drawing-button type="pl-poly-line" grid-size="20"></pl-drawing-button>
+```
 | Attribute Name | Type | Default | Description  |
 --- | --- | --- | ---
 | `umlLineType` | string | Default | Type of UML line. |
