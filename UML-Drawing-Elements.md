@@ -1,5 +1,6 @@
 # Overview
 
+
 # CSS Attributes
 These are the CSS attributes that can be assigned to the UML drawing elements in the HTML file.
 
@@ -35,6 +36,18 @@ These are the CSS attributes that can be assigned to the UML drawing elements in
 `starting-text` | string | -- | Starting text, before user edits |
 `text-type` | string | -- | The type of text. "method" or "attribute" are the only values |
 
+## pl-poly-line
+| Attribute Name | Type | Default | Description  |
+--- | --- | --- | ---
+| `umlLineType` | string | Default | Type of UML line. |
+| `nodes` | list of dict | `[
+                {"left": 200, "top": 200},
+                {"left": 340, "top": 200},
+                {"left": 380, "top": 200},
+            ]' | Coordinates of each vertex. {top: 20, left: 30} (must be careful with quotations) |
+| `end1Shape` and `end2Shape` | string | Default | Type of shape at the endpoint ex. "triangle" |
+| `end1Fill` and `end1Fill` | string | Default | Fill color of endpoint (may not always be a hex number) |
+| `dashed` | boolean | Default | True if dashed |
 
 # Submitted Answers
 These are the important submitted answers data that can be retrieved from a student submission. These are not extensive, if you would like to see a the full submitted answer you can turn on debug mode on a specific question and look under `associated data`. You will see the JSON data under the name of your PL-drawing CSS tag. 
