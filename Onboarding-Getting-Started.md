@@ -33,3 +33,7 @@ This tells Docker to make the directory `/path/to/your/course` available as `/co
 
 0. Once the load-from-disk sequence finishes, click PrairieLearn (top left) to return to main PL view. 
 Under Course Instances (NOT Courses), click one of the courses, and start clicking around to look at the different questions, to get a sense of what is possible.
+
+# 4. IMPORTANT: Advance notice needed when running assessments
+
+If you're planning to run an exam or have a homework due date that is likely to generate any nontrivial surge on PL (more than about 30 students submitting simultaneously), you **must** give a **minimum** of 24 hours heads up on the `#berkeley-cbt-ops` slack channel, so that it gets added to the [CBT Ops calendar](https://calendar.google.com/calendar/u/1?cid=Y19taDQ5ajY4Z2liaXYwN211NHNtOWJjYWU2OEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) and the ops staff can provision accordingly.  **If you fail to do this, you may have technical problems during an exam, and there is no "on-call help".  You will probably have no choice but to stop and reschedule your exam, and nobody wants that.**
