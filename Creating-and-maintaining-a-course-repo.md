@@ -18,7 +18,7 @@ e.g. `pl-ucb-cs61a`, `pl-ucb-ee120`, etc.
 
 4. Select **private** as the new repo's visibility, since PL-related repos will necessarily contain sensitive content (future exam questions, etc.)
 
-5. Create a new team `pl-dev-`_university_`-`_course_, e.g. `pl-dev-ucb-cs10` and grant that team **maintain** access on your repo. Add all instructors and student
+5. Create a new team `pl-dev-`_university_`-`_course_, e.g. `pl-dev-ucb-cs10`, as a child of the team `pl-dev`. Grant the new  team **maintain** access on your repo. Add all instructors and student
 developers for the course to that team. If you don't have the privileges to do this in the org, ask one of the org's owners.
 
 **Please do not grant access to repos on a person-by-person basis.  Teams make it possible for us to track exactly who has access to which course repos!**
