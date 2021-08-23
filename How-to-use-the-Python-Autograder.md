@@ -146,3 +146,6 @@ We will go through this code from the top to the bottom.
 -  `Feedback.check_scalar` takes a name, a reference number (integer, float, etc), and a student number. It will compare them and give feedback that will show up in the feedback panel in `<pl-external-grader-results>`.
 
 - `Feedback.set_score` takes a float that will be how much of the test case the student got right. For example, if there were 5 cases and the student got 1 correct answer, you would pass in 0.2
+
+### Running the course
+- Running this course will be slightly different because you need to allocate a space to run the auto-grading tests. Follow [PraireLearn's guide to Running Locally for Development](https://prairielearn.readthedocs.io/en/latest/externalGrading/#running-locally-for-development).
