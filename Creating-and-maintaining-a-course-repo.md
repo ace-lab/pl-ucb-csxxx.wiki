@@ -1,12 +1,22 @@
+**tl;dr:**  Please follow these rules to keep the project manageable as more courses are added:
+
+* A course repo **must** follow the case-sensitive naming conventions below.
+
+* Access to a course repo **must** be by creating a child team of `pl-dev` following the team naming conventions below, and then adding specific individuals to the team.  "Generic" GitHub accounts shared unofficially by multiple individuals are not allowed, nor is person-level access.
+
+<hr>
+
+# Creating and configuring course repos
+
 A course is the platonic ideal of a class, e.g. `cs61c`.  Each course
 has exactly one repo; different offerings (instances) of the course
 are in a subdirectory of the one repo.
 
-1. On the home page if this repo, click Use This Template, which will [create a brand-new repo (not a
+1. On the home page of this repo, click Use This Template, which will [create a brand-new repo (not a
 fork)](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template)
 that starts from a fresh commit history.
 This will give you the correct basic directory
-structure, etc.
+structure, etc.  If you're migrating a repo from elsewhere, change its ownership to be in the `ace-lab` org, change its name to match this naming convention, then follow the remaining instructions for access control.
 
 2. Select **ace-lab** as the destination of the new repo rather than under your personal
 account.  **If you do not do this, your course repo will not
