@@ -102,7 +102,8 @@ output = ""
 def my_print(*args, **kwargs):
     global output
     end = kwargs.get("end", "\n")
-    output += args[0] + end
+    s = '' if len(args) == 0 else args[0]
+    output += s + end
 
 builtins.print = my_print
 ```
