@@ -33,9 +33,9 @@ developers for the course to that team. If you don't have the privileges to do t
 
 **Please do not grant access to repos on a person-by-person basis.  Teams make it possible for us to track exactly who has access to which course repos!**
 
-5. Also, grant **read** access to the pseudo-users `cbt-DEV-machines` and `cbt-PROD-machines` on your course repo, in order that the courses can be served from Berkeley's PL servers.
+6. Also, grant **read** access to the pseudo-users `cbt-DEV-machines` and `cbt-PROD-machines` on your course repo, in order that the courses can be served from Berkeley's PL servers.
 
-6. **Important.** Just about every type of thing in PL -- course, question, element, etc. -- has a UUID (Universally Unique ID).  You can generate one by typing `uuidgen` at a Mac terminal or by using the [UUID generator](https://www.uuidgenerator.net). For safety, in the template repo all UUID values have been set to "9999...".  **In your new repo, immediately `git rm` any files you do not need, and in the files that remain, replace every UUID with a fresh one.**
+7. **Important.** Just about every type of thing in PL -- course, question, element, etc. -- has a UUID (Universally Unique ID).  You can generate one by typing `uuidgen` at a Mac terminal or by using the [UUID generator](https://www.uuidgenerator.net). For safety, in the template repo all UUID values have been set to "9999...".  **In your new repo, immediately `git rm` any files you do not need, and in the files that remain, replace every UUID with a fresh one.**
 
 ## Repo structure
 
