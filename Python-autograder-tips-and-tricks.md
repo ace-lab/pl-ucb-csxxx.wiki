@@ -135,7 +135,7 @@ def test_1(self):
 
 ## Running function-less code more than once
 
-To address the problem that global statements are executed immediately when loaded into a Python test, we can silently place the student's code into a secret function. Suppose a question requires a student to assign a value to the global variable `x`, and functions are not being used. We can:
+To address the problem that global statements are executed immediately when loaded into a Python test, we can silently place the student's code into a secret function. Suppose a question requires a student to assign a value to the global variable `x`, and functions are not being used. We can modify the submitted file so the contents are indented one level:
 
 ```python
 # in server.py
@@ -166,4 +166,18 @@ def parse(data):
         ]
 ```
 
-TODO: how to get the submitted code from a pl-file-editor.
+Then we can use `leading_code.py` to silently insert a function definition:
+
+```python
+# in leading_code.py
+def answer():  # name this whatever you want
+```
+
+and `trailing_code.py` to return the variable the student's code has set:
+
+```python
+# in trailing_code.py
+    return x  # the indentation must match how the student code was indented.
+```
+
+The function `answer` can now be called in a unit test to validate the student's code. 
