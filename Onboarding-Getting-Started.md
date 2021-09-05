@@ -9,7 +9,7 @@
 It is safe to use the `berkeley-private` channel to discuss "semi-confidential" private topics, e.g. QG content, as UIUC generally doesn't monitor that channel.  If you're unable to get your questions answered within `berkeley-private`, use the `pl-help` channel to ask (polite, well-formed, concise) questions about general QG development, using PL, etc., and the `pl-dev` channel specifically about developing new Elements or contributing to core PL development.
 
 **GitHub access:**  All onboarded developers are given read access to the `pl-ucb-csxxx` repo, which includes example questions and other useful stuff.
-To get access to the repo for the course you're working on, find an owner/admin of that repo and ask them to add you to the appropriate team.  Repo names are `pl-`_school_`-`_course_`, eg `pl-ucb-cs61b`, `pl-csulb-cecs303`, and so on.  Team names are based on repo names but begin with `pl-dev-` rather than just `pl-`, e.g. `pl-dev-ucb-cs61b`.
+To get access to the repo for the course you're working on, find an owner/admin of that repo and ask them to add you to the appropriate team.  Repo names are `pl-`_school_`-`_course_, eg `pl-ucb-cs61b`, `pl-csulb-cecs303`, and so on.  Team names are based on repo names but begin with `pl-dev-` rather than just `pl-`, e.g. `pl-dev-ucb-cs61b`.
 
 # 2. Review materials from 2020-06-09 kickoff meeting
 
