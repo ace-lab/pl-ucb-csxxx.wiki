@@ -4,16 +4,17 @@
 
 **Slack access:** Make sure you're part of the `berkeley-private` channel on the [PrairieLearn Slack](https://prairielearn.slack.com).  If not, email Prof. Fox and he'll add you.  
 
-**Please use your full first and last name and a real photo** on both Slack and Github.
+**If possible, please use your real name and a real photo** on both Slack and Github so we know who you are.  We understand, though, if there are historical or other reasons you prefer not to reveal your identity on Github.
 
 It is safe to use the `berkeley-private` channel to discuss "semi-confidential" private topics, e.g. QG content, as UIUC generally doesn't monitor that channel.  If you're unable to get your questions answered within `berkeley-private`, use the `pl-help` channel to ask (polite, well-formed, concise) questions about general QG development, using PL, etc., and the `pl-dev` channel specifically about developing new Elements or contributing to core PL development.
 
 **GitHub access:**  All onboarded developers are given read access to the `pl-ucb-csxxx` repo, which includes example questions and other useful stuff.
 To get access to the repo for the course you're working on, find an owner/admin of that repo and ask them to add you to the appropriate team.  Repo names are `pl-`_school_`-`_course_, eg `pl-ucb-cs61b`, `pl-csulb-cecs303`, and so on.  Team names are based on repo names but begin with `pl-dev-` rather than just `pl-`, e.g. `pl-dev-ucb-cs61b`.
 
-# 2. Review materials from 2020-06-09 kickoff meeting
+# 2. Review background materials 
 
-* [Slides](https://docs.google.com/presentation/d/1lkTCnLFtjlihn2aES7zQAn7muV37faYI5kcIAHTxojY/edit?usp=sharing)
+* [High level overview of PrairieLearn](https://cssplice.github.io/SIGCSE21/proc/SPLICE2021_SIGCSE_paper_10.pdf)
+* [Slides from 2020-06-09 kickoff meeting](https://docs.google.com/presentation/d/1lkTCnLFtjlihn2aES7zQAn7muV37faYI5kcIAHTxojY/edit?usp=sharing)
 * [Recording of the Zoom meeting](https://berkeley.zoom.us/rec/share/y9EvD5vQ8lJJf5Xt6Ab9QP8-LsfKaaa80XUXrPMPyRk-Ai_QNCbCNACsTIiIfbVw) (needs password: `1w$9=.3&`)
 
 # 3. Get PrairieLearn running locally
