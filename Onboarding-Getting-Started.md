@@ -31,6 +31,17 @@ The usual way to start PL locally is as follows, assuming `/path/to/your/course`
 docker run -it --rm -p 3000:3000 -v /path/to/your/course:/course prairielearn/prairielearn
 ```
 
+For example, if your PL repo is `pl-ucb-123` then this is how you would start PL locally.
+First, cd into the pl-ucb-123 directory.
+Next, run one of the following commands based on your operating system:
+* For Mac and Linux users:
+```
+docker run -it --rm -p 3000:3000 -v $PWD:/course prairielearn/prairielearn
+```
+* For Windows users:
+```
+docker run -it --rm -p 3000:3000 -v %cd%:/course prairielearn/prairielearn
+```
 This tells Docker to make the directory `/path/to/your/course` available as `/course` from PL's point of view.  If you are working with several different course repos, you can give additional `-v` options but you must specify `/course2`, `/course3`, etc. as the PL mount point.  (Up to 9 are allowed.)
 
 
