@@ -20,3 +20,23 @@ The two main required parts are `<pl-question-panel>...</pl-question-panel>`, wh
 
 [Mustache](http://mustache.github.io/mustache.5.html) can be used to dereference `params`.  If something was set up in `server.py` as `data["params"]["foo"]` then it can be interpolated in HTML with `{{params.foo}}`.  The namespace of params is flat.
 
+You can iterate over a collection of objects.  For example, if you setup `data["params"]["anArray"]` as follows:
+
+```python
+data["params"]["anArray"] = [
+  {"first": "armando", "last": "fox"},
+  {"first": "dan", "last": "garcia"}
+]
+```
+
+then in your template you can loop over it like this:
+
+```html
+<ul>
+  {#params.anArray}
+    <li>Full name: {{last}}, {{first}} </li>
+  {/params.anArray}
+</ul>
+```
+
+See the [Mustache docs](http://mustache.github.io/mustache.5.html) for more behaviors.
