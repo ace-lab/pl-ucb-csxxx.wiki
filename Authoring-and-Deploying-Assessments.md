@@ -20,6 +20,11 @@ Before an assessment can be deployed to students, you **must** do the following,
 - You **must set the `credit` property in `allowAccess`** otherwise it's assumed to be 0 and student scores will be 0% in an assessment even if they answer all questions correctly! The [`accessControl` documentation of `credit`](https://prairielearn.readthedocs.io/en/latest/accessControl/#credit) provides how the value of this property is used
 - You should **avoid the `"mode" : "Exam"` property**. At first look, this seems like something you want. But it's not! This is strictly for assessments run at UIUC's Computer Based Testing Facility and the assessment will only be available if it's access from there. The [`accessControl` documentation of server modes](https://prairielearn.readthedocs.io/en/latest/accessControl/#server-modes) explains this property. Basically, if you're not at UIUC, avoid it!
 
+(work in progress)
+
+In this explanation, "assessment" can be either a homework-mode or exam-mode PrairieLearn assessment, i.e. anything that has its own `infoAssessment.json` file.
+
+
 # Deploying the assessment
 
 `cbt-dev.berkeley.edu` is the current student-facing server.
@@ -30,3 +35,18 @@ TBD: instructions for "testing" an assessment using Docker, then deploying it on
 If for some reason, you need to see the specific variant of a question, try the following (Posted by Jonatan on Slack#pl-help):
 > if you go to the assessment log under the assessment details, you will find the specific instances the student used (e.g., S-1#1). If you click on that link you'll find the student's version of that particular variant.
 If from there you go to the Instructor information box, you will see a link for the QID, that link feeds the appropriate variant seed to the instructor view.
+
+# After the assessment is closed
+
+[External docs](https://prairielearn.readthedocs.io/en/latest/accessControl/#active-assessments)
+
+If you want students to be able to have read-only access to quizzes **after** the quiz closes (eg for review), make the following the **first** stanza of the `allowAccess` part of `infoAssessment.json`:
+
+```javascript
+{
+  "mode": "Public",
+  "active": false
+}
+```
+
+Public mode actually doesn't matter for us - it means any IP address can access the exam.  (`Exam` mode should be avoided, as described above.)  Non-active means that students cannot interact with the assessment in any way, only view it. 
