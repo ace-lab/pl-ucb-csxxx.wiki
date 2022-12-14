@@ -16,18 +16,22 @@ Before an assessment can be deployed to students, you **must** do the following,
 * Post a note in the `#berkeley-cbt-ops` channel of the [UIUC PL Slack](https://prairielearn.slack.com) stating that you've made the calendar entry.
 
 # Creating the assessment
+
 - The [PL Assessment Configuration](https://prairielearn.readthedocs.io/en/latest/assessment/) page provides most of the information needed to create and configure an assessment. See next items for useful and critical information
 - You **must set the `credit` property in `allowAccess`** otherwise it's assumed to be 0 and student scores will be 0% in an assessment even if they answer all questions correctly! The [`accessControl` documentation of `credit`](https://prairielearn.readthedocs.io/en/latest/accessControl/#credit) provides how the value of this property is used
 - You should **avoid the `"mode" : "Exam"` property**. At first look, this seems like something you want. But it's not! This is strictly for assessments run at UIUC's Computer Based Testing Facility and the assessment will only be available if it's access from there. The [`accessControl` documentation of server modes](https://prairielearn.readthedocs.io/en/latest/accessControl/#server-modes) explains this property. Basically, if you're not at UIUC, avoid it!
 
-(work in progress)
-
-In this explanation, "assessment" can be either a homework-mode or exam-mode PrairieLearn assessment, i.e. anything that has its own `infoAssessment.json` file.
-
-
 # Deploying the assessment
 
-`cbt-dev.berkeley.edu` is the current student-facing server.
+If you're using bCourses and want to link the assessment from there, [follow these instructions](https://prairielearn.readthedocs.io/en/latest/courseInstance/) to set that up (search for "LTI").  Note that when setting things like due dates and when the assessment is available, these settings exist both in `infoAssessment.json` and bCourses, but the more restrictive settings will dominate. (If the student clicks thru bCourses but they are outside the time windows allowed in `infoAssessment.json`, PL will not allow them to do the assignment.)  
+
+As a corollary, if you need to put in extra-time accommodations or conflict times, you need to do that in `infoAssessment.json` whether or not you choose to do it in bCourses.  Someday we hope to have this integration be better.
+
+1. Make sure you've debugged/dry-run everything and pushed to the `master` branch of the course's repo
+
+2. Log in to the PL server, click your course instance, then Sync (in the navbar), and Pull From GitHub Repo.  This pulls the HEAD of `master` to be the deployed version.
+
+3. 
 
 TBD: instructions for "testing" an assessment using Docker, then deploying it on `cbt-dev`
 
