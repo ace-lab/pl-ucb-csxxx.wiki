@@ -31,8 +31,21 @@ In this explanation, "assessment" can be either a homework-mode or exam-mode Pra
 
 TBD: instructions for "testing" an assessment using Docker, then deploying it on `cbt-dev`
 
-# Access to variant given to student
-If for some reason, you need to see the specific variant of a question, try the following (Posted by Jonatan on Slack#pl-help):
+# Dealing with question bugs/issues
+
+## Issues with questions
+
+A student can manually 'report an issue' with a question while doing an assessment, or if the question causes a runtime error, an issue is automatically filed.  (So if 200 students hit the same issue on the same question, you get 200 issues to clean up.)
+
+**Important.** For some simple question types, like mult-choice/select-all, the link to the question in the Issues view will link to the specific variant seen by the student.  So don't be surprised if you fix the issue in the question and re-sync but then clicking the link in the Issue still causes the question error!
+
+Issues appear most-recent-first and filtering is limited.  Be careful of the "Close all issues" button - it really closes **all** issues, not just the ones returned by the current filter!
+
+
+## Access to variant given to student
+
+If for some reason, you need to see the specific variant of a question that was given to a particular student, try the following (Posted by Jonatan on Slack#pl-help):
+
 > if you go to the assessment log under the assessment details, you will find the specific instances the student used (e.g., S-1#1). If you click on that link you'll find the student's version of that particular variant.
 If from there you go to the Instructor information box, you will see a link for the QID, that link feeds the appropriate variant seed to the instructor view.
 
