@@ -28,7 +28,7 @@ e.g. `pl-ucb-cs61a`, `pl-ucb-ee120`, etc.
 
 4. Select **private** as the new repo's visibility, since PL-related repos will necessarily contain sensitive content (future exam questions, etc.)
 
-5. Create a new team `pl-dev-`_university_`-`_course_, e.g. `pl-dev-ucb-cs10`, as a child of the team `pl-dev`. Grant the new  team **maintain** access on your repo. Add all instructors and student
+5. Create a new team `pl-dev-`_university_`-`_course_, e.g. `pl-dev-ucb-cs10`, as a child of the team `pl-dev` (or ask one of the org admins to create it). Grant the new  team **maintain** access on your repo. Add all instructors and student
 developers for the course to that team. If you don't have the privileges to do this in the org, ask one of the org's owners.
 
 **Please do not grant access to repos on a person-by-person basis.  Teams make it possible for us to track exactly who has access to which course repos!**
@@ -61,4 +61,8 @@ like a collection of questions) of that course instance.  The most
 important file inside an assessment is the `.json` file that actually
 contains the details of the assessment (which questions, grading
 policy, etc.)
+
+## Creating the course on the CBT servers (`cbt-`{dev,prod}`.berkeley.edu}
+
+Ask [Finsen Chiu](mailto:finsen@eecs.berkeley.edu) to do the one-time creation of a course on the server and link it to your repo.  Subsequent offerings of the course are just different course instances (different subdirs within the `courseInstances/` dir of your repo).  One person (the course's logical faculty owner) should be given staff privileges on the server, and can then add TAs with sub-privileges once that is done.  Note that the maintainers of this GitHub org **do not** have privileges to make these changes on the server, only Finsen can do that.
 
