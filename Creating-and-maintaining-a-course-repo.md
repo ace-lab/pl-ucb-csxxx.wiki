@@ -64,5 +64,10 @@ policy, etc.)
 
 ## Creating the course on the CBT servers (`cbt-`{dev,prod}`.berkeley.edu}
 
-Ask [Finsen Chiu](mailto:finsen@eecs.berkeley.edu) to do the one-time creation of a course on the server and link it to your repo.  Subsequent offerings of the course are just different course instances (different subdirs within the `courseInstances/` dir of your repo).  One person (the course's logical faculty owner) should be given staff privileges on the server, and can then add TAs with sub-privileges once that is done.  Note that the maintainers of this GitHub org **do not** have privileges to make these changes on the server, only Finsen can do that.
+Ask [Finsen Chiu](mailto:finsen@eecs.berkeley.edu) to do the one-time creation of a course on the server and link it to your repo.  Subsequent offerings of the course are just different course instances (different subdirs within the `courseInstances/` dir of your repo).  
+
+**IMPORTANT.**  One person (the course's logical faculty owner) should be given "owner" privileges on the server, and can then add TAs with sub-privileges once that is done.  Note that the maintainers of this GitHub org **do not** have privileges to make these changes on the server, only Finsen can do that.
+
+To allow access to student assessment data (i.e. grades), for example for exporting, an owner can go to the course's Staff tab and add users with specific privileges under the "Student data access" column to view/export student grades or manually change student grades (e.g. when regrades are necessary).
+
 
