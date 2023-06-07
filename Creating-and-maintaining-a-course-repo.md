@@ -1,12 +1,46 @@
+
 **tl;dr:**  Please follow these rules to keep the project manageable as more courses are added:
 
 * A course repo **must** follow the case-sensitive naming conventions below.
 
-* Access to a course repo **must** be by creating a child team of `pl-dev` following the team naming conventions below, and then adding specific individuals to the team.  "Generic" GitHub accounts shared unofficially by multiple individuals are not allowed, nor is person-level access.
+* Access to a course repo **must** be by creating a child team of `pl-dev` following the team naming conventions below, and then adding specific individuals to the team.  "Generic" GitHub accounts shared unofficially by multiple individuals are not allowed, nor is person-level access.  PL admins at UCB will set this up when we first setup your course repo.
 
 <hr>
 
-# Creating and configuring course repos
+## Repo access
+
+When we create your course repo, we also create a GitHub team named the same way, e.g. for course repo `pl-ucb-ee125`, we will create the team `pl-dev-ucb-ee125`.  All access to the course repo should be via adding/removing people from that team, **not by adding/removing individual access on the repo.**  Each person must have their own GitHub account---please don't setup a shared GitHub account that many people know the password to---course materials are too sensitive to be handled that way.
+
+## Repo structure
+
+Within a course repo,
+`courseInstances/` should contain subdirectories for each offering of
+the course, beginning with Fa,Sp,or Su plus a 2-digit year, eg Fa20.
+
+`questions/` contains all the questions (that is, question generators)
+used by any instance of the course.  Question subdirs should have names that
+describe the content/topic of the question, **not** how it is used.
+E.g. good question name: "html-css-simple-1".  Bad name:
+"Exam1Question4".  This template repo contains some interesting questions
+developed for some of our courses.  The
+[pl-example-questions](https://github.com/ace-lab/pl-example-questions)
+repo also has lots of examples of question generators.
+
+Question subdirs can be nested, so (e.g.) if you have a whole bunch of
+QGs that address roughly the same topic, you can group them.
+
+Within a course instance, the `assessments` subdir contains one subdir
+for each assessment (homework, exam, quiz, lab, anything that looks
+like a collection of questions) of that course instance.  The most
+important file inside an assessment is the `.json` file that actually
+contains the details of the assessment (which questions, grading
+policy, etc.)
+
+# Info for PL admins
+
+**You probably don't need to read past this point unless you're part of the team administering PrairieLearn itself.**
+
+## Creating and configuring course repos
 
 A course is the platonic ideal of a class, e.g. `cs61c`.  Each course
 has exactly one repo; different offerings (instances) of the course
@@ -34,33 +68,6 @@ developers for the course to that team. If you don't have the privileges to do t
 **Please do not grant access to repos on a person-by-person basis.  Teams make it possible for us to track exactly who has access to which course repos!**
 
 6. Also, grant **read** access to the pseudo-users `cbt-DEV-machines` and `cbt-PROD-machines` on your course repo, in order that the courses can be served from Berkeley's PL servers.
-
-7. **Important.** Just about every type of thing in PL -- course, question, element, etc. -- has a UUID (Universally Unique ID).  You can generate one by typing `uuidgen` at a Mac terminal or by using the [UUID generator](https://www.uuidgenerator.net). For safety, in the template repo all UUID values have been set to "9999...".  **In your new repo, immediately `git rm` any files you do not need, and in the files that remain, replace every UUID with a fresh one.**
-
-## Repo structure
-
-Within a course repo,
-`courseInstances/` should contain subdirectories for each offering of
-the course, beginning with Fa,Sp,or Su plus a 2-digit year, eg Fa20.
-
-`questions/` contains all the questions (that is, question generators)
-used by any instance of the course.  Question subdirs should have names that
-describe the content/topic of the question, **not** how it is used.
-E.g. good question name: "html-css-simple-1".  Bad name:
-"Exam1Question4".  This template repo contains some interesting questions
-developed for some of our courses.  The
-[pl-example-questions](https://github.com/ace-lab/pl-example-questions)
-repo also has lots of examples of question generators.
-
-Question subdirs can be nested, so (e.g.) if you have a whole bunch of
-QGs that address roughly the same topic, you can group them.
-
-Within a course instance, the `assessments` subdir contains one subdir
-for each assessment (homework, exam, quiz, lab, anything that looks
-like a collection of questions) of that course instance.  The most
-important file inside an assessment is the `.json` file that actually
-contains the details of the assessment (which questions, grading
-policy, etc.)
 
 ## Creating the course on the CBT servers (`cbt-`{dev,prod}`.berkeley.edu}
 
