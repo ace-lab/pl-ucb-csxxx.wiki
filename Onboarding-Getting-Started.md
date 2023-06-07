@@ -21,13 +21,7 @@ It is safe to use the `berkeley-private` channel to discuss "semi-confidential" 
 **GitHub access:**  All onboarded developers are given read access to the `pl-ucb-csxxx` repo, which includes example questions and other useful stuff.
 To get access to the repo for the course you're working on, find an owner/admin of that repo and ask them to add you to the appropriate team.  Repo names are `pl-`_school_`-`_course_, eg `pl-ucb-cs61b`, `pl-csulb-cecs303`, and so on.  Team names are based on repo names but begin with `pl-dev-` rather than just `pl-`, e.g. `pl-dev-ucb-cs61b`.
 
-# 2. Review background materials 
-**Note: All Zoom videos no longer exist.**
-* [High level overview of PrairieLearn](https://cssplice.github.io/SIGCSE21/proc/SPLICE2021_SIGCSE_paper_10.pdf)
-* [Slides from 2020-06-09 kickoff meeting](https://docs.google.com/presentation/d/1lkTCnLFtjlihn2aES7zQAn7muV37faYI5kcIAHTxojY/edit?usp=sharing)
-* [Recording of the Zoom meeting](https://berkeley.zoom.us/rec/share/y9EvD5vQ8lJJf5Xt6Ab9QP8-LsfKaaa80XUXrPMPyRk-Ai_QNCbCNACsTIiIfbVw) (needs password: `1w$9=.3&`)
-
-# 3. Get PrairieLearn running locally
+# 2. Get PrairieLearn running locally
 
 0. Install the free Docker Community Edition on your [Mac](https://docs.docker.com/docker-for-mac/install/), [Windows](https://store.docker.com/editions/community/docker-ce-desktop-windows), or Linux computer. **Windows users note:** You want the Community Edition, not the Toolbox.   Windows Home Edition doesn’t support running this, but Windows 10 Pro or Edu does. Anyone with a CalNet ID can get Windows 10 Edu from [software.berkeley.edu](https://software.berkeley.edu).
  
@@ -56,8 +50,8 @@ This tells Docker to make the directory `/path/to/your/course` available as `/co
 
 
 0. Once the load-from-disk sequence finishes, click PrairieLearn (top left) to return to main PL view. 
-Under Course Instances (NOT Courses), click one of the courses, and start clicking around to look at the different questions, to get a sense of what is possible.
+Under Course Instances (NOT Courses), click one of the courses, and start clicking around to look at the different questions, to get a sense of what is possible.  (Or just click on Questions in the top navbar.)
 
-# 4. IMPORTANT: Advance notice needed when running assessments
+# 3. IMPORTANT: Advance notice needed when running assessments
 
 If you're planning to run an exam or have a homework due date that is likely to generate any nontrivial surge on PL (more than about 30 students submitting simultaneously), you **must** give a **minimum** of 24 hours heads up on the `#berkeley-cbt-ops` slack channel, so that it gets added to the [CBT Ops calendar](https://calendar.google.com/calendar/u/1?cid=Y19taDQ5ajY4Z2liaXYwN211NHNtOWJjYWU2OEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) and the ops staff can provision accordingly.  **If you fail to do this, you may have technical problems during an exam, and there is no "on-call help".  You will probably have no choice but to stop and reschedule your exam, and nobody wants that.**
