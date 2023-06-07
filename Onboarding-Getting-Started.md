@@ -8,6 +8,10 @@
 
 * Once a course is set up, you can add/remove course staff from the team as needed, and you can sync your course to the server any time things change.
 
+* There's essentially two "levels" of authoring PL content.  "Basic level" means you use PL's built-in elements to author questions.  An element is a prebuilt chunk of a question, and there's lots and lots of them: see the [official docs](https://prairielearn.readthedocs.io/en/latest/elements/).  To use elements, you are just authoring basic HTML mixed in with "element markup", but you don't have to write any code.  (Though with some elements, writing a small amount of code can greatly enhance what the element can do, such as generating random parameters for a question rather than having the question content be completely static.)
+
+* "Advanced level" means you are creating your own interactive questions that either combine elements in a novel way, or require interactive functionality not provided by any existing element.  Perhaps you do this by creating your own one-off questions, or perhaps you do it by creating a new element type that others can then use in the future to create similar questions.  Either way, depending on the functionality and complexity 
+
 # 1. Get connected to teams
 
 **Who's Who:**  Make sure the current "Personnel" tab of [this spreadsheet](https://docs.google.com/spreadsheets/u/1/d/1XglZ8uoIFijYkffZKClgkpkX3O1WvUrhllM6iFONJww/edit#gid=564181412) includes your contact info, course affiliation, faculty advisor, etc.
