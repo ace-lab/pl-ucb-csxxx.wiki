@@ -3,6 +3,8 @@ This is the information you'll need for the most basic python autograding. I wil
 
 More details on python autograding can be at [PrairieLearn's official documentation](https://prairielearn.readthedocs.io/en/latest/python-grader/) and [python autograding docs](https://github.com/stanleyko2004/external-grading-info/blob/master/python_autograding.md)
 
+**Note:** If the student is supposed to write Python code that uses `input()` or `print()`, you have to take special steps since such code doesn't execute the way you expect in the autograder.  [Here are some techniques](./Python-autograder-tips-and-tricks) that can help in such cases; read those **after** you understand the basics explained here.
+
 ## Overall Course Directory
 This is what the overall course Directory should look like.
 ```
