@@ -1,10 +1,20 @@
+#0. From 10,000 feet (or, From 3,048 meters)
+
+* We operate a campus server confusingly named `cbt-dev.berkeley.edu` where you can login with CalNet credentials; that is where students go to do homeworks/take exams on PL.
+
+* Your course team will do all your authoring in a GitHub repo, which you periodically sync to that server.  **You will not use the server for authoring.**  You can run PL locally on your own computer and do your authoring that way, then commit the results to GitHub.
+
+* One-time setup for a new course involves (1) creating a new course repo, (2) creating a team of people who have access to it, (3) creating the course on the PL server and linking it to the repo. These are steps we do with information from you.
+
+* Once a course is set up, you can add/remove course staff from the team as needed, and you can sync your course to the server any time things change.
+
 # 1. Get connected to teams
 
 **Who's Who:**  Make sure the current "Personnel" tab of [this spreadsheet](https://docs.google.com/spreadsheets/u/1/d/1XglZ8uoIFijYkffZKClgkpkX3O1WvUrhllM6iFONJww/edit#gid=564181412) includes your contact info, course affiliation, faculty advisor, etc.
 
 **Slack access:** Make sure you're part of the `berkeley-private` channel on the [PrairieLearn Slack](https://prairielearn.slack.com).  If not, email Prof. Fox and he'll add you.  
 
-**If possible, please use your real name and a real photo** on both Slack and Github so we know who you are.  We understand, though, if there are historical or other reasons you prefer not to reveal your identity on Github.
+**If possible, please use your real name and a real photo** on both Slack and Github so we know who you are.  We understand if there are historical or other reasons you prefer not to reveal your identity on Github, but with a lot of users, it's getting hard to know who's who.
 
 It is safe to use the `berkeley-private` channel to discuss "semi-confidential" private topics, e.g. QG content, as UIUC generally doesn't monitor that channel.  If you're unable to get your questions answered within `berkeley-private`, use the `pl-help` channel to ask (polite, well-formed, concise) questions about general QG development, using PL, etc., and the `pl-dev` channel specifically about developing new Elements or contributing to core PL development.
 
