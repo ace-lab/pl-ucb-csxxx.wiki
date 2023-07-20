@@ -35,9 +35,9 @@ then in your template you can loop over it like this:
 
 ```html
 <ul>
-  {#params.anArray}
+  {{#params.anArray}}
     <li>Full name: {{last}}, {{first}} </li>
-  {/params.anArray}
+  {{/params.anArray}}
 </ul>
 ```
 
