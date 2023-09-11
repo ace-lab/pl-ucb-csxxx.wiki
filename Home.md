@@ -10,3 +10,5 @@ If you're new to the project, start with [Onboarding](./Onboarding-Getting-Start
 [Developer Resources](./Resources-for-Developers).
 
 The other topics in the right sidebar mostly speak for themselves.
+
+**Need to know which version of PrairieLearn is deployed on cbt-dev?**  Check [this live link.](https://cbt-dev.berkeley.edu/vers.txt)
