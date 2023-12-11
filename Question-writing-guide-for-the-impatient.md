@@ -10,7 +10,7 @@ The `grade(data)` entry point gets handed the same `data` hash but now `data["su
 
 All elements that support "correct answer" functionality are graded for you.  For elements whose contents you want to grade yourself, use `data["submitted_answers"]` to extract the answers, and fill in `data["partial_scores"][key]` with the partial-credit score (0.0 to 1.0) for getting that answer right.  The total of all partial scores for a question should be 1.0 (100%).
 
-Debugging `server.py` is a pain.  The best thing I have found is to `import sys` at the top, then use `sys.stderr.write(string)` to log stuff. When running PL in development mode, the console log will be captured and shown to you when you submit a question for grading.
+Debugging `server.py` is a pain; I have not been able to get the interactive debugger (`pdb.set_trace()`) to work, probably because at runtime the grading process is not connected to an interactive terminal.  The best thing I have found is to `import sys` at the top, then use `sys.stderr.write(string)` to log stuff. When running PL in development mode, the console log will be captured and shown to you when you submit a question for grading.  Another possibility is to `import logging`, then use `logging.warn("something")` and raise an exception.  This will cause a runtime error when the question is submitted for grading, but the embedded terminal display in the PrairieLearn window will show the result of the logging call.
 
 # question.html
 
