@@ -1,12 +1,6 @@
-# Server info
-
-Server questions should be asked in the `#berkeley-cbt-ops` channel of the main [UIUC Slack workspace](prairielearn.slack.com), which is monitored by [Erik Rogers](mailto:ejrogers@berkeley.edu) and others.
-
-[Info about version of PL the `cbt-dev` server is running](https://cbt-dev.berkeley.edu/vers.txt)
-
-The version normally matches [this repo and branch](https://github.com/cbt-sys/UCB-PrairieLearn/tree/ucb-pldev).
-
 # Zoom Recordings and slides from team meetings (please don't distribute to people who can't access this repo)
+
+**Note** many of these have been obsoleted by changes in PL functionality.  Use/view at own risk. Not supported; don't ask questions about them.
 
 [Slides](https://docs.google.com/presentation/d/1FD-bVeL12exQBpJVTKXMlwGvxYjCjjeCmzSoWkKNVFE/edit#slide=id.g8a9dc46297_1_0) (single deck, updated for each meeting except Kickoff)
 
