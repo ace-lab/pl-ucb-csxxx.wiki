@@ -1,8 +1,13 @@
-#0. From 10,000 feet (or, From 3,048 meters)
+# From 10,000 feet (or, From 3,048 meters)
 
-* We operate a campus server confusingly named `cbt-dev.berkeley.edu` where you can login with CalNet credentials; that is where students go to do homeworks/take exams on PL.
+* There are 2 systems we use.  Sign in to both with CalNet credentials, **not Google**.  [PrairieLearn](us.prairielearn.com) ("PL") is where you author assessments and questions.  If your *only* assessments are exams (we use "exam" to also mean "quiz", i.e. anything that is exam-like), your students may never need to interact with PL directly; if you also have homework or takehome exams in PL, then they will.  [PrairieTest](us.prairietest.com) allows students to make reservations to take exams in the [CBTF](https://rtl.berkeley.edu/cbtf) and manages the scheduling of those exams -- which student is authorized to take which exam at which times, which students have DSP accommodations of various kinds, etc.
 
-* Your course team will do all your authoring in a GitHub repo, which you periodically sync to that server.  **You will not use the server for authoring.**  You can run PL locally on your own computer and do your authoring that way, then commit the results to GitHub.
+* **Your students MUST** login to PrairieTest at least once per semester in order to be able to either (a) make reservations for exams or (b) have their DSP accommodations respected when making reservations.  If a student is enrolled in multiple courses that use PrairieTest, they must accept "invitations" to join each of the courses.
+
+* Your course is basically a GitHub repo.  Logging in to PL (above) and clicking "Sync" for your course will cause the latest version of the `main` branch of your repo to be published to the student-facing server.  So the general workflow is: modify the repo, push changes to the `main` branch, then sync the course.
+
+* PL has a rudimentary web UI (really a glorified file editor) for editing questions and assessments.  Most people find it more straightforward to work in the repo directly by running PL locally in a Docker container, but it's up to you.  If you use the GUI, changes you make there are essentially pushed immediately to the main repo.
+
 
 * One-time setup for a new course involves (1) creating a new course repo, (2) creating a team of people who have access to it, (3) creating the course on the PL server and linking it to the repo. These are steps we do with information from you.
 
