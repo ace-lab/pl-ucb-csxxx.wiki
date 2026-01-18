@@ -1,8 +1,24 @@
+In PL, a "question" really means "question generator", since implicitly, every question (even those with "zero code" below) has the built-in potential for some randomization.  
+
+At baseline, a question is **one screen in a web browser** where a student answers one or more things.  
+
+Each question lives in its own subdirectory under `questions/` in your course repo.  A hierarchy of directories is fine, but all questions must be somewhere under `questions/`, and that directory must contain *all* and *only* valid questions.  A valid question is a subdirectory containing at least the two files `info.json` and `question.html`; it may also contain other files.
+
+Roughly, there are 3 "tiers" of content (questions) you can author:
+
+I) zero-code: 100% of the question lives in `question.html`, which consists of HTML plus markup for pre-existing PL "[elements](https://prairielearn.readthedocs.io/en/latest/elements/)".  If you look at the [element docs](https://prairielearn.readthedocs.io/en/latest/elements/), you'll see that many elements have some simple randomization built-in.  for example, the `pl-checkbox` ("select all that apply") element lets you specify a very large number of both correct and incorrect (distractor) choices, specify whether some of those specific choices MUST appear but let PL choose the rest, dictate the  minimum/maximum number of correct/incorrect choices that should be displayed, etc.  Built-in elements also know how to grade themselves: eg the `pl-checkbox` element allows various schemes for computing partial credit.
+
+II) moderate-code: part of the responsibility for generating the question resides in a python funciton generate() inside a file server.py.  in this function, you pick appropriate (and maybe constraiend) random values that will be used in the question.  then in the HTML file, you substitute the actual values into what the student is given.  finally, you can provide a grading function that computes the correct answer based on the values.
+
+III) bespoke: you write custom code in the HTML file and custom code in server.py so that anything that can be displayed/rendered in a browser can be shown as the question, and any user interaction supported by the browser (drag/drop, drawing, etc) can become part of the student response.  a special case of this is you encapsulate this logic into a new Element that others can then re-use in mode I or II.
+
+For levels II and III, you need a `server.py` file in the question's directory.
+
 # server.py
 
 The `generate(data)` entry point is passed a nested hash `data`.  You should fill out the following **and return the hash as the return value of this function**:
 
-* `data["params"]`: a hash of things that need to be available for rendering `question.html` and/or available at grading time
+* `data["params"]`: a hash of things that need to be available for rendering `question.html` and/or available at grading time.  The key `data["params"]["foo"]` can be referenced in `question.html` as `{{ params.foo }}`.
 
 * `data["correct_answers"]`: for question elements that have a notion of a correct answer, like `pl-number-input` and `pl-string-input`, a hash (dict) whose keys are referenced in the elements.  For example, if you have a `<pl-string-input answer-name="foo">`, you should set `data["correct_answers"]["foo"]` to the correct answer for that string input.  
 
